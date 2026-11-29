@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Sysmind project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="System monitor with a disk platter and resource trace" width="220">
 </p>
 
 <h1 align="center">Sysmind</h1>
